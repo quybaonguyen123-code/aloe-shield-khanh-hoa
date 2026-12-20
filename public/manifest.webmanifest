@@ -1,0 +1,18 @@
+{
+  "name": "ALOE-SHIELD KHÁNH HÒA – OCOP XANH",
+  "short_name": "ALOE-SHIELD",
+  "description": "Hệ chế phẩm sinh học tuần hoàn Nha đam & Chitosan – Chăm sóc cây trồng & Bảo quản nông sản sạch",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF4E6",
+  "theme_color": "#1B5E20",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
